@@ -12,3 +12,12 @@ The Director approved the revised Tideglass RPG key art (younger Xavier, longer 
 ## Upload status
 
 The two full-resolution PNGs were packaged locally without modification. Binary upload was blocked by the available connector's inability to accept the workspace file references, and direct Git access was unavailable. This Markdown record is not evidence that the PNGs are present remotely. Verify both file paths and hashes after upload. No source code or other artwork is authorized for publication by this approval.
+
+## Verified remote upload — 2026-12-08
+
+Director uploaded both full-resolution PNGs to `main` in commit [2bd7179640cffdbe0d88aa269e869d89d9bf8321](https://github.com/BitsTested/Tideglass/commit/2bd7179640cffdbe0d88aa269e869d89d9bf8321). Both were retrieved independently as PNG bytes; SHA-256, byte count and dimensions exactly match the approved candidates listed above. The earlier upload blocker is resolved.
+
+- [Approved RPG key art](../../tideglass_rpg_approved_2026-12-08%281%29.png) — SHA-256 exact match.
+- [Approved family harbor art](../../xavier_angelina_family_harbor%281%29.png) — SHA-256 exact match.
+
+The browser saved the files at repository root with `(1)` suffixes rather than the originally proposed directory. These are the verified current paths; no move, overwrite or additional publication was performed. This does not advance the engineering milestone.
