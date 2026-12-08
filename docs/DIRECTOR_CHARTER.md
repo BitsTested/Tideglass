@@ -32,3 +32,7 @@ Approved master assets (binary upload pending):
 - `art/branding/king_miguel_s_bilingual_fantasy_card.png` — 3,298,932 bytes, SHA-256 `306cd7624b08c0aa7c7b650032c327c5c8f1553c2007c388fb02e8f419a86a31`. Approved proxy card-back variant; not the studio splash.
 
 The Director authorizes these two artwork files for GitHub and Dropbox preservation. The files are present in the project conversation, but their remote upload is not yet verified. Do not substitute a redraw or infer approval of other assets. Commercial rights review remains separate.
+
+
+## Verified artwork checkpoint
+The official bilingual studio logo is now tracked on main at `art/branding/ai_slop_bilingual_studios_emblem.png` (Git blob `5da98293e26e38af8ba7895b640fcf68bc10860b`, 2,393,520 bytes; matches the approved original). This supersedes the earlier pending-upload wording for the studio logo only. The proxy card-back master is still pending GitHub upload; it is saved in Dropbox Studio Branding.
