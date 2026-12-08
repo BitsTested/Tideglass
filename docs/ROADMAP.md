@@ -28,7 +28,11 @@ Date: 2026-12-08. Windows first; Dreamcast port conditional on feasibility. Two 
 ## Retail readiness
 Reproducible builds, controller and keyboard validation, performance evidence, original or licensed assets, crash and save integrity testing where relevant, accessible controls, storefront compliance, appropriate packaging, rollback plan and no unresolved critical defects. Independent acceptance for each game.
 
-## Current gate
+## Current gate — superseding micro-session revision
+
+The controlling current execution plan is [0.1A.3R — 56 micro-sessions](MICRO_ROADMAP_0.1A.3R.md). Earlier broad worker authorizations are superseded; R01 only is the next read-only inventory. The original gates below are retained as historical context and long-range objectives, not instructions to advance. All micro-sessions are pending management acceptance.
+
+## Historical 0.1A gate
 0.1A physical validation remains pending. 0.1A.1 is the bounded initial worker assignment for baseline recovery and verification; do not proceed to 0.1B without Director acceptance. Initial repository contains documentation only. Source, original concept art and binary are retained in the Director's bootstrap archive and should not be committed to a public repository without explicit authorization.
 
 This Markdown roadmap is the canonical worker-readable counterpart to the existing 0.1A Word roadmap. It incorporates the repository establishment and baseline verification addendum.
