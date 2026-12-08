@@ -27,3 +27,7 @@ Primitive placeholder character; fixed camera; CPU renderer; no combat, audio, s
 
 ## Next assignment
 0.1A.1: recover source, independently reproduce and fix defects, preserve scope, submit evidence and downloadable Windows build to management. Do not progress to 0.1B without approval.
+
+## Management addendum — 0.1A.3R, December 8, 2026
+
+The previous broad worker assignments are superseded. Use [the micro-session roadmap](MICRO_ROADMAP_0.1A.3R.md) and START_HERE.md. At last pre-revision audit, main was 76d480b93ca8b3dc5a3086b529fdc39c70ea4570; approved art and documentation were present, but no engine source, engineering branch or CI run. Local 0.1A.1/0.1A.2 changes are reported, not independently accepted. The second worker became read-only; its engineering results are not verified. No cause for read-only status is established. R01 verifies remote inventory only; R02 checks archives. Do not begin edits before an accessible durable checkpoint exists. No physical testing until the integrated candidate reaches I08. All 56 IDs pending.
