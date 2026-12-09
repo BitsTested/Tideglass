@@ -27,12 +27,12 @@ Native Dreamcast test deliverables: a bootable self-contained CDI disc image bui
 
 Official development identity: **AI Slop Bilingual Studios**. Mascot: King Miguel, the crowned orange-and-white cat in purple and gold. Official bilingual signature: “Human-directed. AI-developed.” / “Dirigido por humanos. Desarrollado con IA.” Retain BitsTested as the existing GitHub account/remote identifier; no account or repository rename authorized. Both Tideglass and Xavier & Angelina use this studio identity. All player-facing UI, dialogue, tutorials, subtitles and gameplay text must be developed in English and natural Latin American Spanish together, with externalized string IDs, font/diacritic tests, language selection and parity checks. Do not require duplicated game logic. Voice localization scope remains to be determined. I01 must include an approved studio splash followed by title art; optimize separate runtime copies for Dreamcast and PC, preserve master artwork unchanged. No mandatory startup delay; measure splash impact. No new implementation authorized by this charter; R01 remains the current gate.
 
-Approved master assets (binary upload pending):
+Approved master assets:
 - `art/branding/king_miguel_ai_slop_bilingual_studios_emblem.png` — 2,393,520 bytes, SHA-256 `2446d52ff4f4d385db66812c0debe37d9e78abfa4f2dd3dd6a379f86f0b3c3c2`. Bilingual studio splash master.
-- `art/branding/king_miguel_s_bilingual_fantasy_card.png` — 3,298,932 bytes, SHA-256 `306cd7624b08c0aa7c7b650032c327c5c8f1553c2007c388fb02e8f419a86a31`. Approved proxy card-back variant; not the studio splash.
+- `art/branding/king_miguel_ai_slop_bilingual_proxies_cardback.png` — 3,298,932 bytes, SHA-256 `306cd7624b08c0aa7c7b650032c327c5c8f1553c2007c388fb02e8f419a86a31`. Approved proxy card-back variant; not the studio splash.
 
-The Director authorizes these two artwork files for GitHub and Dropbox preservation. The files are present in the project conversation, but their remote upload is not yet verified. Do not substitute a redraw or infer approval of other assets. Commercial rights review remains separate.
+The Director authorizes these two artwork files for GitHub and Dropbox preservation. Both master files are preserved in Dropbox Studio Branding with the canonical filenames. The studio emblem is verified in GitHub; the proxy card-back GitHub upload is not verified. Do not substitute a redraw or infer approval of other assets. Commercial rights review remains separate.
 
 
 ## Verified artwork checkpoint
-The official bilingual studio logo is now tracked on main at `art/branding/king_miguel_ai_slop_bilingual_studios_emblem.png` (Git blob `5da98293e26e38af8ba7895b640fcf68bc10860b`, 2,393,520 bytes; matches the approved original). This supersedes the earlier pending-upload wording for the studio logo only. The proxy card-back master is still pending GitHub upload; it is saved in Dropbox Studio Branding.
+The official bilingual studio logo is now tracked on main at `art/branding/king_miguel_ai_slop_bilingual_studios_emblem.png` (Git blob `5da98293e26e38af8ba7895b640fcf68bc10860b`, 2,393,520 bytes; matches the approved original). This supersedes the earlier pending-upload wording for the studio logo only. The proxy card-back master is saved under the canonical filename in Dropbox Studio Branding; it was not found at either expected GitHub path on main.
